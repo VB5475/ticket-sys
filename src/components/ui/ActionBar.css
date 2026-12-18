@@ -1,0 +1,74 @@
+.action-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  padding: 8px 16px;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  box-shadow: 0 -2px 8px rgba(30, 74, 122, 0.07);
+  flex-shrink: 0;
+}
+
+.action-bar__inner {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 14px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-family: inherit;
+  border-radius: var(--radius);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--transition);
+  border: 1px solid transparent;
+}
+
+.action-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.action-btn--secondary {
+  color: var(--text-secondary);
+  background: var(--bg-tint);
+  border-color: var(--border);
+}
+
+.action-btn--save {
+  color: #ffffff;
+  background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+  border-color: rgba(34, 197, 94, 0.35);
+  box-shadow: 0 2px 6px rgba(34, 197, 94, 0.25);
+}
+
+.action-btn--save:hover:not(:disabled) {
+  background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+}
+
+.action-btn--cancel {
+  color: var(--warning);
+  background: var(--orange-light);
+  border-color: rgba(227, 116, 0, 0.25);
+}
+
+.action-btn--primary {
+  color: #fff;
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+.action-btn--warning {
+  color: #fff;
+  background: var(--warning);
+  border-color: var(--warning);
+}

@@ -1,0 +1,20 @@
+.loader-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 32px;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.loader-spin {
+  animation: ent-spin 0.8s linear infinite;
+  color: var(--primary);
+}
+
+@keyframes ent-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

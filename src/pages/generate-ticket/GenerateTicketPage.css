@@ -1,0 +1,7 @@
+.generate-page {
+  overflow: auto;
+}
+
+.generate-page .form-card {
+  min-height: 0;
+}
