@@ -37,7 +37,7 @@ export default function LoginPage() {
           </div>
           <div>
             <h1>Ticketing System</h1>
-            <p className="login-brand__tagline">IMS workspace</p>
+            <p className="login-brand__tagline">Support Workspace</p>
           </div>
         </div>
         <form className="login-card" onSubmit={handleSubmit}>
